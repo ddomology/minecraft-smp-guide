@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111d19"><meta name="description" content="WILD SMP — 순정 마인크래프트 야생 서버. 접속 주소와 플레이 가이드.">
+<title>WILD SMP — 한 블록부터 시작하는 야생</title>
+<style>
+:root{color-scheme:dark;--bg:#101914;--panel:#19271f;--ink:#f1f4e5;--muted:#a9b9aa;--green:#c1f27d;--line:#35483a;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #ffe6a0;outline-offset:4px}::selection{background:var(--green);color:var(--bg)}
+.wrap{width:min(1160px,calc(100% - 48px));margin:auto}.nav{height:80px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font:900 19px var(--mono);letter-spacing:-1px}.cube{width:25px;height:25px;display:inline-block;position:relative;background:#557b37;box-shadow:inset 0 7px #b5e276,inset -7px 0 #36573a,0 3px #08130d;image-rendering:pixelated}.brand em{font-style:normal;color:var(--green)}.navlinks{display:flex;gap:26px;font-size:13px;color:var(--muted)}.navlinks a:hover{color:var(--green)}.navcta{font:700 12px var(--mono);border:1px solid var(--line);padding:9px 15px}
+.hero{min-height:570px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:28px;padding:72px 0 54px;position:relative}.hero:before{content:"";position:absolute;inset:0 -10vw;background:radial-gradient(ellipse at 76% 40%,#29433288,transparent 54%);z-index:-1}.eyebrow{font:700 11px var(--mono);letter-spacing:.17em;color:var(--green);display:flex;gap:9px;align-items:center}.dot{display:inline-block;width:8px;height:8px;background:#a4b5a7;box-shadow:0 0 0 4px #a4b5a71a;flex-shrink:0}.dot.online{background:#a9ee76;box-shadow:0 0 0 4px #a9ee7620,0 0 15px #a9ee7666}.dot.offline{background:#e5ad79;box-shadow:0 0 0 4px #e5ad7922}.hero h1{font-size:clamp(64px,9vw,125px);line-height:.82;letter-spacing:-.085em;margin:27px 0 27px;font-weight:950}.hero h1 span{color:var(--green);display:block;text-shadow:5px 5px #344e2b}.lead{font-size:clamp(17px,2vw,21px);font-weight:700;margin:0 0 10px;letter-spacing:-.045em}.desc{color:var(--muted);font-size:14px;max-width:440px;margin:0 0 25px;word-break:keep-all}
+.address{background:#1a2820;border:1px solid #456043;padding:13px 13px 13px 16px;display:flex;align-items:center;gap:12px;max-width:480px;box-shadow:4px 4px 0 #090e0b}.address-inner{min-width:0;flex:1}.label{color:var(--muted);font:700 10px var(--mono);letter-spacing:.12em;display:block;margin-bottom:4px}.address code{font:700 clamp(11px,1.35vw,15px) var(--mono);color:#eff8d9;overflow-wrap:anywhere}.copy{background:var(--green);border:0;color:#162113;padding:12px 17px;box-shadow:inset 0 -4px #7eae42;font-size:12px;font-weight:850;white-space:nowrap;transition:transform .15s,background .15s}.copy:hover{background:#ddffa7;transform:translateY(-2px)}.copy:active{transform:translateY(2px);box-shadow:none}.micro{font-size:12px;color:var(--muted);margin-top:15px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.micro b{font-weight:600;color:var(--ink)}.sep{color:#586e5b}
+.art{position:relative;aspect-ratio:1.06;min-width:0;align-self:center}.art canvas{display:block;width:100%;height:100%;image-rendering:pixelated;filter:drop-shadow(0 23px 24px #0008)}.artlabel{position:absolute;top:1%;right:0;color:#94ae97;font:10px var(--mono);letter-spacing:.12em;display:flex;gap:8px;align-items:center}.artlabel:before{content:"";width:23px;height:1px;background:#69896c}.artcaption{position:absolute;right:0;bottom:3%;font:10px var(--mono);color:#a2b6a1;letter-spacing:.06em;border-left:2px solid #60864d;padding-left:10px}.artcaption b{display:block;color:var(--green);font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:#15211a;margin-bottom:76px}.stat{padding:23px 24px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat .label{margin-bottom:7px}.stat strong{font:800 clamp(18px,2.6vw,26px) var(--mono);letter-spacing:-.055em}.stat p{font-size:11px;color:var(--muted);margin:5px 0 0}.stat button{background:transparent;border:0;color:var(--muted);padding:0 0 0 5px;line-height:1}.stat button:hover{color:var(--green)}.statusline{display:flex;gap:12px;align-items:center}
+.section{padding:0 0 76px;scroll-margin-top:32px}.sectionhead{display:flex;justify-content:space-between;align-items:flex-end;gap:15px;margin-bottom:27px}.sectionhead h2{font-size:clamp(26px,4vw,40px);letter-spacing:-.07em;line-height:1.15;margin:8px 0 0;font-weight:850}.sectionhead .aside{font-size:13px;color:var(--muted);text-align:right;word-break:keep-all}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:var(--panel);border:1px solid var(--line);padding:23px;min-height:213px;position:relative;transition:background .2s,border .2s,transform .2s}.step:hover{background:#203328;border-color:#6a8b56;transform:translateY(-3px)}.stepnum{font:700 12px var(--mono);color:var(--green)}.stepicon{font:700 25px var(--mono);margin:18px 0 14px;color:#c4e7a1;line-height:1}.step h3{font-size:18px;margin:0 0 7px;letter-spacing:-.04em}.step p{font-size:13px;margin:0;color:var(--muted);word-break:keep-all}.step a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.rules{display:grid;grid-template-columns:1fr 1.4fr;border:1px solid var(--line);background:#17231b}.rulesintro{padding:34px;border-right:1px solid var(--line);background:repeating-linear-gradient(135deg,transparent 0 19px,#ffffff02 19px 20px)}.rulesintro h2{font-size:30px;letter-spacing:-.06em;line-height:1.2;margin:13px 0 12px}.rulesintro p{color:var(--muted);font-size:13px;margin:0;word-break:keep-all}.rulelist{padding:12px 26px}.rule{padding:16px 0;display:grid;grid-template-columns:34px 1fr;gap:11px;border-bottom:1px solid var(--line)}.rule:last-child{border:0}.rule .sym{font:800 19px var(--mono);color:var(--green)}.rule h3{font-size:14px;margin:0 0 3px}.rule p{margin:0;color:var(--muted);font-size:12px;word-break:keep-all}
+.faq{display:grid;grid-template-columns:1fr 1.5fr;gap:42px}.faq h2{font-size:32px;letter-spacing:-.06em;line-height:1.2;margin:9px 0}.faq p{color:var(--muted);font-size:13px}.faq details{border-bottom:1px solid var(--line);padding:15px 0}.faq details:first-child{border-top:1px solid var(--line)}.faq summary{cursor:pointer;font-weight:700;font-size:14px;display:flex;justify-content:space-between;gap:12px;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";font:700 19px var(--mono);color:var(--green)}.faq details[open] summary::after{content:"−"}.faq details p{margin:10px 0 3px;word-break:keep-all}.footer{border-top:1px solid var(--line);padding:26px 0 32px;display:flex;align-items:center;justify-content:space-between;gap:15px;color:var(--muted);font:11px var(--mono)}.footer a:hover{color:var(--green)}.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:10;background:#d3f5ac;color:#102013;padding:13px 22px;font-size:13px;font-weight:750;box-shadow:4px 4px #344e2b;transition:opacity .18s,transform .18s;text-align:center;max-width:90vw}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:800px){.wrap{width:calc(100% - 32px)}.nav{height:65px}.navlinks{gap:15px}.navlinks a:last-child{display:none}.hero{grid-template-columns:1fr;gap:10px;padding:50px 0 10px;min-height:0}.hero h1{font-size:clamp(82px,18vw,116px)}.art{width:min(100%,450px);margin:auto}.artcaption{bottom:8%}.stats{grid-template-columns:repeat(2,1fr);margin-bottom:55px}.stat{padding:17px}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.steps{grid-template-columns:1fr}.step{min-height:0;padding:20px}.stepicon{margin:12px 0}.section{padding-bottom:55px}.sectionhead .aside{display:none}.rules,.faq{grid-template-columns:1fr;gap:0}.rulesintro{border-right:0;border-bottom:1px solid var(--line);padding:24px}.rulelist{padding:5px 20px}.faq>div:first-child{margin-bottom:18px}.footer{flex-wrap:wrap}.navcta{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head>
+<body>
+<div class="wrap">
+<header class="nav"><a href="#" class="brand" aria-label="WILD SMP 홈"><i class="cube" aria-hidden="true"></i>WILD<em>SMP</em></a><nav class="navlinks" aria-label="메뉴"><a href="#join">접속 방법</a><a href="#rules">플레이 안내</a><a href="#faq">FAQ</a></nav><a class="navcta" href="#join">JOIN WORLD ↗</a></header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+<div class="herocopy"><div class="eyebrow"><i class="dot online" aria-hidden="true"></i> OPEN SURVIVAL WORLD / JAVA</div>
+<h1 id="hero-title">WILD<span>SMP.</span></h1>
+<p class="lead">한 블록부터, 우리만의 세계로.</p><p class="desc">누구나 들어올 수 있는 순정 마인크래프트 야생 서버. 새로운 땅을 탐험하고, 집을 짓고, 함께 살아남으세요.</p>
+<div class="address"><div class="address-inner"><span class="label">SERVER ADDRESS</span><code id="server-address">lotion-xhtml.tun.ply.gg</code></div><button class="copy" type="button" data-copy>주소 복사 ↗</button></div>
+<div class="micro"><b>화이트리스트 없음</b><span class="sep">/</span>정품 Java 계정<span class="sep">/</span>26.4.1</div>
+</div>
+<div class="art"><div class="artlabel">WORLD / 001</div><canvas id="terrain" width="360" height="340" role="img" aria-label="초록색 나무와 작은 집이 있는 공중의 픽셀 아트 섬"></canvas><div class="artcaption"><b>THE OVERWORLD</b>BUILD · EXPLORE · SURVIVE</div></div>
+</section>
+<div class="stats" aria-label="서버 정보">
+<div class="stat"><span class="label">01 / SERVER STATUS</span><div class="statusline"><i id="status-dot" class="dot" aria-hidden="true"></i><strong id="status">CHECK…</strong><button id="refresh" type="button" aria-label="서버 상태 새로 확인" title="새로고침">↻</button></div><p id="checked" aria-live="polite">상태 확인 중</p></div>
+<div class="stat"><span class="label">02 / PLAYERS</span><strong id="players">— / 10</strong><p>최대 동시 접속 10명</p></div>
+<div class="stat"><span class="label">03 / VERSION</span><strong>26.4.1</strong><p>Java Edition · Vanilla</p></div>
+<div class="stat"><span class="label">04 / DIFFICULTY</span><strong>HARD</strong><p>생존 모드 · PvP 허용</p></div>
+</div>
+<section class="section" id="join"><div class="sectionhead"><div><div class="eyebrow">01 — GET STARTED</div><h2>3단계면 입장 완료.</h2></div><div class="aside">별도의 가입이나 화이트리스트 신청은 필요 없어요.</div></div>
+<div class="steps">
+<article class="step"><span class="stepnum">STEP 01</span><div class="stepicon" aria-hidden="true">[▶]</div><h3>마인크래프트 실행</h3><p>공식 런처에서 Java Edition 26.4.1을 실행하세요. <a href="https://www.minecraft.net/download" target="_blank" rel="noopener noreferrer">런처 다운로드</a></p></article>
+<article class="step"><span class="stepnum">STEP 02</span><div class="stepicon" aria-hidden="true">[+]</div><h3>서버 추가</h3><p>멀티플레이 → 서버 추가에서 이름을 WILD SMP로 입력하고, 위의 서버 주소를 붙여넣으세요.</p></article>
+<article class="step"><span class="stepnum">STEP 03</span><div class="stepicon" aria-hidden="true">[↗]</div><h3>야생 시작!</h3><p>서버에 접속하면 바로 생존 월드에 입장할 수 있어요. 인원이 가득 찬 경우 잠시 후 다시 시도하세요.</p></article>
+</div></section>
+<section class="section" id="rules"><div class="rules"><div class="rulesintro"><div class="eyebrow">02 — PLAY TOGETHER</div><h2>자유롭게.<br>서로 즐겁게.</h2><p>순정 야생의 재미를 함께 나누기 위한 기본 플레이 에티켓.</p></div><div class="rulelist">
+<div class="rule"><div class="sym">01</div><div><h3>공정한 플레이</h3><p>핵이나 치트 클라이언트 사용은 피하고 순정 야생을 즐겨주세요.</p></div></div>
+<div class="rule"><div class="sym">02</div><div><h3>PvP 활성화</h3><p>전투가 가능한 서버예요. 다른 사람의 플레이도 존중해주세요.</p></div></div>
+<div class="rule"><div class="sym">03</div><div><h3>함께 만드는 세계</h3><p>다른 플레이어의 건축물과 물품은 서로 합의하고 이용해주세요.</p></div></div>
+</div></div></section>
+<section class="section faq" id="faq"><div><div class="eyebrow">03 — HELP DESK</div><h2>궁금한 점.</h2><p>접속하기 전에 확인해 주세요.</p></div><div>
+<details><summary>아무나 접속할 수 있나요?</summary><p>네. 화이트리스트는 비활성화되어 있습니다. 서버 주소를 알고 있는 정품 Java Edition 사용자는 별도 신청 없이 접속할 수 있습니다.</p></details>
+<details><summary>모바일이나 Bedrock도 되나요?</summary><p>현재는 Java Edition 전용입니다. 모바일 및 Bedrock Edition은 지원하지 않습니다.</p></details>
+<details><summary>서버가 오프라인이라고 나와요.</summary><p>운영 PC가 꺼져 있거나 서버가 재시작 중이면 접속할 수 없어요. 잠시 후 다시 확인하세요. 상태 조회는 외부 API를 사용하므로 실제 접속 상태와 차이가 날 수 있습니다.</p></details>
+<details><summary>서버 이용료가 있나요?</summary><p>서버 접속은 무료입니다. 단, 마인크래프트 Java Edition 정품 계정이 필요합니다.</p></details>
+</div></section>
+</main><footer class="footer"><span>WILD SMP / COMMUNITY SERVER</span><span>공식 Mojang 또는 Microsoft 서비스가 아닙니다.</span><a href="#hero-title">BACK TO TOP ↑</a></footer>
+</div><div id="toast" class="toast" role="status" aria-live="polite">서버 주소를 복사했어요.</div>
+<script>
+const HOST='lotion-xhtml.tun.ply.gg';
+let toastTimer;
+function toast(s){const t=document.getElementById('toast');t.textContent=s;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2500)}
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{if(navigator.clipboard&&isSecureContext){await navigator.clipboard.writeText(HOST)}else{const x=document.createElement('textarea');x.value=HOST;x.style.position='fixed';x.style.opacity='0';document.body.append(x);x.select();const ok=document.execCommand('copy');x.remove();if(!ok)throw Error('copy')};b.textContent='복사 완료 ✓';toast('서버 주소를 복사했어요.');setTimeout(()=>b.textContent='주소 복사 ↗',2200)}catch{toast('주소를 직접 선택해 복사해주세요.')}}));
+const statusEl=document.getElementById('status'),dot=document.getElementById('status-dot'),players=document.getElementById('players'),checked=document.getElementById('checked'),refresh=document.getElementById('refresh');
+let busy=false,last=0;
+async function check(){if(busy||Date.now()-last<15000)return;busy=true;last=Date.now();refresh.disabled=true;statusEl.textContent='CHECK…';dot.className='dot';checked.textContent='상태 확인 중';try{const r=await fetch('https://api.mcstatus.io/v2/status/java/'+HOST+'?query=false',{signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error('status');const j=await r.json();if(typeof j.online!=='boolean')throw Error('data');statusEl.textContent=j.online?'ONLINE':'OFFLINE';dot.className='dot '+(j.online?'online':'offline');players.textContent=j.online&&Number.isInteger(j.players?.online)?j.players.online+' / '+(j.players.max||10):'— / 10';checked.textContent='외부 조회 · '+new Date().toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'});}catch{statusEl.textContent='UNKNOWN';dot.className='dot';players.textContent='— / 10';checked.textContent='상태 조회 불가 · 직접 접속해 보세요.'}finally{busy=false;refresh.disabled=false}}
+refresh.addEventListener('click',check);check();setInterval(()=>{if(!document.hidden)check()},90000);
+const cv=document.getElementById('terrain'),c=cv.getContext('2d');c.imageSmoothingEnabled=false;
+const W=360,H=340,X=179,Y=89,U=12,V=6,Z=12;
+function rand(x,y,z=0){let n=Math.imul(x+211,374761393)^Math.imul(y+73,668265263)^Math.imul(z+91,1274126177);n=Math.imul(n^(n>>>13),1274126177);return ((n^(n>>>16))>>>0)/4294967296}
+function p(x,y,z){return [X+(x-y)*U,Y+(x+y)*V-z*Z]}
+function poly(pts,color){c.fillStyle=color;c.beginPath();pts.forEach((a,i)=>i?c.lineTo(...a):c.moveTo(...a));c.closePath();c.fill()}
+function block(x,y,z,col){let a=p(x,y,z+1),b=p(x+1,y,z+1),d=p(x,y+1,z+1),e=p(x+1,y+1,z+1);poly([d,e,p(x+1,y+1,z),p(x,y+1,z)],col[1]);poly([b,e,p(x+1,y+1,z),p(x+1,y,z)],col[2]);poly([a,b,e,d],col[0])}
+const grass=[['#a3ce6b','#5c7945','#405e36'],['#93c060','#547846','#3e6138'],['#b0d67b','#69854c','#496a3c'],['#8eb05b','#527341','#3f5a36']],dirt=[['#876445','#674a36','#4c3b30'],['#9a7351','#79533c','#594232'],['#76583e','#5b4332','#47352b']],stone=[['#657368','#47554e','#35433e'],['#778479','#536158','#3b4c44']],wood=[['#b18b56','#765033','#553c2d']],leaf=[['#6c9b4d','#456d39','#325837'],['#82ad55','#547b3c','#3c6234'],['#4f8645','#35623a','#294c34']],plank=[['#ddbc79','#a6834a','#81613c']],roof=[['#b76a43','#854a35','#613b2d']],water=[['#70c1bc','#3c868e','#2d656e']],path=[['#c4ad7b','#8b7754','#6d604a']];
+const blocks=new Map();function add(x,y,z,palette){blocks.set(x+','+y+','+z,{x,y,z,palette})}
+function color(palette,x,y,z){return palette[Math.floor(rand(x,y,z)*palette.length)]}
+const N=11;for(let x=0;x<N;x++)for(let y=0;y<N;y++){let e=Math.abs(x-5)+Math.abs(y-5);if(e>9||(e===9&&rand(x,y)<.58))continue;let depth=Math.max(1,Math.floor(5.8-e*.43+rand(x,y)*1.5));for(let z=-depth;z<0;z++)add(x,y,z,z===-1?dirt:stone);add(x,y,0,(x===5&&y>=3)||(y===6&&x>=3&&x<=8)?path:grass)}
+for(let x=1;x<4;x++)for(let y=6;y<9;y++)if(x+y>7&&x+y<12)add(x,y,0,water);
+function tree(x,y,h){for(let z=1;z<=h;z++)add(x,y,z,wood);for(let dx=-1;dx<=1;dx++)for(let dy=-1;dy<=1;dy++)for(let z=h-1;z<=h+1;z++){if(z===h+1&&Math.abs(dx)+Math.abs(dy)>1)continue;if(z===h-1&&Math.abs(dx)+Math.abs(dy)>1)continue;if(dx===0&&dy===0&&z<h+1)continue;add(x+dx,y+dy,z,leaf)}add(x,y,h+2,leaf)}
+tree(1,3,4);tree(8,1,4);tree(9,7,3);tree(2,9,3);
+for(let x=4;x<=7;x++)for(let y=2;y<=4;y++)for(let z=1;z<=3;z++)if(x===4||x===7||y===2||y===4)add(x,y,z,(x===4||x===7)&&((y===2||y===4))?wood:plank);
+for(let x=3;x<=8;x++)for(let y=1;y<=5;y++){let z=4+Math.max(0,2-Math.abs(y-3));add(x,y,z,roof)}
+add(5,5,1,path);add(5,4,1,[['#4f3c28','#4b3526','#30271e']]);add(5,4,2,[['#4f3c28','#4b3526','#30271e']]);
+add(7,4,2,[['#c7e3b4','#659e97','#477c7b']]);add(7,3,2,[['#c7e3b4','#659e97','#477c7b']]);add(6,2,7,stone);add(6,2,8,stone);
+for(let x=1;x<10;x++)for(let y=1;y<10;y++){if(rand(x,y,25)>.88&&!blocks.has(x+','+y+',1')&&blocks.get(x+','+y+',0)?.palette===grass){add(x,y,1,[['#c7e08d','#8dbb55','#709949']])}}
+const ordered=[...blocks.values()].sort((a,b)=>(a.x+a.y+a.z)-(b.x+b.y+b.z)||a.z-b.z||a.y-b.y);
+function draw(t){c.clearRect(0,0,W,H);const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const bob=reduced?0:Math.round(Math.sin(t/1800)*2);c.save();c.translate(0,bob);
+for(let i=0;i<33;i++){let x=Math.floor(rand(i,52)*W),y=Math.floor(rand(i,88)*H);if(x>50&&x<310&&y>65&&y<250)continue;let a=.18+rand(i,92)*.25+(reduced?0:Math.sin(t/1100+i)*.1);c.fillStyle='rgba(183,230,148,'+a+')';c.fillRect(x,y,i%8===0?2:1,i%8===0?2:1)}
+poly([[X-92,287],[X,272],[X+92,287],[X,305]],'#0b130e66');
+for(const b of ordered)block(b.x,b.y,b.z,color(b.palette,b.x,b.y,b.z));
+for(const [x,y] of [[1,5],[8,8],[4,8]]){const a=p(x+.5,y+.5,1);c.fillStyle='#f7e7a6';c.fillRect(a[0]-1,a[1]-4,3,3);c.fillStyle='#889c54';c.fillRect(a[0],a[1]-1,1,4)}
+c.restore();if(!reduced)requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+</script></body></html>
